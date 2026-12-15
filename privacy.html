@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · ROXY 469</title>
-<meta name="description" content="How ROXY 469, Tax On Demand's internal assistant, handles data, including Google user data.">
+<meta name="description" content="How ROXY 469, Tax On Demand's internal assistant, handles data, including Google user data (Gmail and Google Drive).">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <main>
   <header>
     <h1>ROXY 469 Privacy Policy</h1>
-    <p class="sub">Last updated: December 15, 2026</p>
+    <p class="sub">Last updated: December 15, 2026 (added Google Drive)</p>
   </header>
 
   <p>ROXY 469 ("ROXY", "the app") is a private, internal assistant operated by Tax On Demand. This policy explains what data ROXY uses, why, and how it is protected. ROXY is not offered to the public. Only the business owner and staff the owner approves can use it.</p>
@@ -25,13 +25,20 @@
   <p>ROXY <strong>never sends, deletes, labels or changes</strong> email. Every draft stays in the owner's Drafts folder until the owner decides what to do with it. ROXY does not open or download attachments. Messages the owner labels <code>NoROXY</code> are skipped entirely.</p>
   <p>Only the owner's Gmail account is connected. Gmail features work only in the owner's private Telegram chat with ROXY. Staff never receive any Gmail data.</p>
 
+  <p>ROXY also connects to the owner's Google Drive with these permissions:</p>
+  <ul>
+    <li><strong>Read files</strong> (<code>drive.readonly</code>): Google requires this permission to read files the owner places in ROXY's folder. ROXY's code only looks inside two folders it creates: <strong>ROXY</strong> and <strong>ROXY Team</strong> (inside ROXY). It refuses to open any file outside them.</li>
+    <li><strong>Create files</strong> (<code>drive.file</code>): to create those two folders and to save new Google Docs in them when asked.</li>
+  </ul>
+  <p>ROXY <strong>never edits, deletes, moves or shares</strong> Drive files. In the owner's private chat, ROXY can use both folders. In the staff team chat, ROXY can use only the ROXY Team folder. Staff never receive Gmail data or files from the owner's ROXY folder.</p>
+
   <h2>2. How the data is used</h2>
-  <p>Email content is used only to answer the owner's request at that moment: summaries, answers about a message, or draft replies. It is not used for advertising, profiling, selling, or training AI models.</p>
-  <p>To produce an answer, the relevant text is sent to OpenAI's API, which ROXY uses as its AI engine, with request storage turned off. ROXY is designed to keep out sensitive financial and identity numbers. Social Security numbers, ITINs, EINs, bank account and routing numbers and card numbers are masked before email text is used.</p>
+  <p>Email and file content is used only to answer the request at that moment: summaries, answers about a message or document, draft replies, or new documents. It is not used for advertising, profiling, selling, or training AI models.</p>
+  <p>To produce an answer, the relevant text is sent to OpenAI's API, which ROXY uses as its AI engine, with request storage turned off. ROXY is designed to keep out sensitive financial and identity numbers. Social Security numbers, ITINs, EINs, bank account and routing numbers and card numbers are masked before email or file text is used.</p>
 
   <h2>3. Storage and retention</h2>
   <ul>
-    <li>ROXY does not keep a copy of the owner's mailbox.</li>
+    <li>ROXY does not keep a copy of the owner's mailbox or Drive files.</li>
     <li>Short-term chat memory lasts at most 24 hours (the last 12 messages of a conversation) so ROXY can follow the conversation. It can be cleared at any time with <code>/reset</code>.</li>
     <li>System logs record what happened, such as errors and timing. They do not store message or email text, and they mask digits.</li>
     <li>The Google access key is stored encrypted as a secret in ROXY's hosting service and is never shown in chats or logs.</li>
@@ -47,7 +54,7 @@
   <p>ROXY is not used to prepare, file or store tax returns, and it is not a place to share taxpayer records. Users are instructed not to send sensitive taxpayer information to ROXY. ROXY automatically refuses messages that appear to contain such numbers.</p>
 
   <h2>7. Removing access</h2>
-  <p>The owner can disconnect ROXY from Gmail at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Once removed, ROXY can no longer read email or create drafts.</p>
+  <p>The owner can disconnect ROXY from Gmail and Google Drive at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Once removed, ROXY can no longer read email or files, create drafts or create documents.</p>
 
   <h2>8. Changes and contact</h2>
   <p>If this policy changes, the "Last updated" date above will change too. For questions, contact Tax On Demand through the support email shown on ROXY's Google sign-in screen.</p>
